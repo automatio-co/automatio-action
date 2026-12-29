@@ -9,3 +9,13 @@ jobs:
       - uses: actions/setup-node@v5
         with: { node-version: 24 }
       - run: npm test
+  # The action as a workflow runs it. A made-up key must stop the step with our words.
+  refuses-a-wrong-key:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - id: task
+        uses: ./
+        continue-on-error: true
+        with: { api-key: aut_FAKE_madeUp, goal: Say hi }
+      - run: test "${{ steps.task.outcome }}" = failure
