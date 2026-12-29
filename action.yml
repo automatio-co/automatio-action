@@ -1,0 +1,36 @@
+name: Automatio agent task
+description: Hand a task to an AI agent that can search the web and read pages, and use its answer in your workflow.
+author: Automatio
+branding:
+  icon: zap
+  color: purple
+inputs:
+  api-key:
+    description: Your Automatio API key with "Agent runs" switched on. Store it as a repository secret.
+    required: true
+  goal:
+    description: What you want done, in plain words.
+    required: true
+  continue-task-id:
+    description: The ID of an earlier task whose words and results the agent may use.
+    required: false
+  wait-minutes:
+    description: How long to wait for the result. With 0 the step only starts the task.
+    required: false
+    default: "15"
+  summary:
+    description: Write the result to the job summary.
+    required: false
+    default: "true"
+outputs:
+  task-id:
+    description: The ID of the task.
+  status:
+    description: completed, failed, cancelled, awaiting_input or running.
+  result:
+    description: The agent's answer.
+  credits-spent:
+    description: The credits the task used.
+runs:
+  using: node24
+  main: src/index.js

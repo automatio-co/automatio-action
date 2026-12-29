@@ -1,0 +1,9 @@
+{
+  "name": "automatio-action",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GitHub Action that hands a task to an Automatio agent",
+  "license": "MIT",
+  "type": "module",
+  "scripts": { "test": "node --test" }
+}
