@@ -49,4 +49,12 @@ The step fails when the task fails, is cancelled, needs an answer from a person,
 - Pass `result` to a script through `env`, as above, and not inside `run`. It is text from an AI that read the web.
 - GitHub does not give secrets to workflows started by a pull request from a fork, so the action cannot run there.
 
-The action has no dependencies. It sends the goal and the key to `automatio.ai` and nothing else. Prices: [automatio.ai/pricing](https://automatio.ai/pricing). Help: support@automatio.ai
+## What it is good for, and its limits
+
+The answer is written by an AI. It suits research, summaries, checks of a public page and reports that a person reads. It can be wrong or incomplete, so do not let it decide alone on something you cannot undo, such as a release or a deletion.
+
+If an answer is wrong or not acceptable, tell us at support@automatio.ai or open an issue here. You can also [report it to GitHub](https://github.com/contact/report-content).
+
+## Your data
+
+The action has no dependencies. It sends the goal and the key to `automatio.ai` and nothing else. How we handle it: [privacy policy](https://automatio.ai/privacy). Your use of Automatio follows our [terms](https://automatio.ai/terms-of-service); the code of this action is under the MIT license. Prices: [automatio.ai/pricing](https://automatio.ai/pricing). Help: support@automatio.ai
